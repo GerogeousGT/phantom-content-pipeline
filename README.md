@@ -65,6 +65,7 @@ Markdown-файлы постов на разных стадиях готовно
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Архитектурный бриф: конвейер, упрощения, лог решений |
 | [PHANTOM_PLAN.md](PHANTOM_PLAN.md) | План реализации по этапам (чек-листы done/not done) |
 | [.claude/agents/](.claude/agents/) | Промпты sub-agents: copywriter, researcher |
+| [.claude/skills/phantom-guide/](.claude/skills/phantom-guide/) | Скилл-гид по репозиторию для Claude Code: структура, запуск, конвенции, чек-лист публикации |
 | [agents/](agents/) | Документация по агентам (текущая реализация / следующий этап) |
 | [briefs/](briefs/) | Брифы на разных стадиях: inbox → approved → done, archive |
 | [knowledge_base/](knowledge_base/) | Семантический поиск по базе книг (скрипты + ChromaDB) |
